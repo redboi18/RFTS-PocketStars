@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "rfts_pocketstars",
+	"version": "${version}",
+	"name": "RFTS PocketStar",
+	"description": "Makes the Pocket Star have physics",
+	"authors": [
+		"Redcat_XVIII"
+	],
+	"license": "MIT",
+	"icon": "assets/rfts_pocketstars/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.red.RFTSPocketStar"
+		]
+	},
+	"mixins": [
+		"rfts_pocketstars.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

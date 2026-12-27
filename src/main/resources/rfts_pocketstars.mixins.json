@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.red.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PocketStarEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}
